@@ -1,0 +1,225 @@
+[{
+  "_id": {
+    "$oid": "6a0c6f11a8a37070d3dcbe56"
+  },
+  "materia_id": 201,
+  "semestre": 4,
+  "nombre": "Conciencia Histórica",
+  "maestro": "Antonio Fregoso"
+},
+{
+  "_id": {
+    "$oid": "6a0c6fc3a8a37070d3dcbe57"
+  },
+  "materia_id": 202,
+  "semestre": 4,
+  "nombre": "Base de Datos Relacionales",
+  "maestro": "Miriam Alvarez"
+},
+{
+  "_id": {
+    "$oid": "6a0c6fcda8a37070d3dcbe58"
+  },
+  "materia_id": 203,
+  "semestre": 4,
+  "nombre": "Base de Datos No Relacionales",
+  "maestro": "Victor Ocyel"
+},
+{
+  "_id": {
+    "$oid": "6a0c6fd8a8a37070d3dcbe59"
+  },
+  "materia_id": 204,
+  "semestre": 4,
+  "nombre": "Temas Selectos de Matemáticas",
+  "maestro": "Felipe Medina"
+},
+{
+  "_id": {
+    "$oid": "6a0c6fe2a8a37070d3dcbe5a"
+  },
+  "materia_id": 205,
+  "semestre": 4,
+  "nombre": "Ingles IV",
+  "maestro": "Hector Ordoñez"
+},
+{
+  "_id": {
+    "$oid": "6a0c6feca8a37070d3dcbe5b"
+  },
+  "materia_id": 206,
+  "semestre": 4,
+  "nombre": "Ciencias Sociales III",
+  "maestro": "Luis Alberto"
+},
+{
+  "_id": {
+    "$oid": "6a0c6ff5a8a37070d3dcbe5c"
+  },
+  "materia_id": 207,
+  "semestre": 4,
+  "nombre": "Tutoria",
+  "maestro": "Hector Ordoñez"
+},
+{
+  "_id": {
+    "$oid": "6a0e04de067909968c44a5af"
+  },
+  "materia_id": 301,
+  "semestre": 6,
+  "nombre": "Humanidades III",
+  "maestro": "Anayatzin"
+},
+{
+  "_id": {
+    "$oid": "6a0e04eb067909968c44a5b0"
+  },
+  "materia_id": 302,
+  "semestre": 6,
+  "nombre": "Implica Aplicaciones",
+  "maestro": "Victor Ocyel "
+},
+{
+  "_id": {
+    "$oid": "6a0e04f9067909968c44a5b1"
+  },
+  "materia_id": 303,
+  "semestre": 6,
+  "nombre": "Materia y Energia",
+  "maestro": "Lourdes c"
+},
+{
+  "_id": {
+    "$oid": "6a0e050a067909968c44a5b2"
+  },
+  "materia_id": 304,
+  "semestre": 6,
+  "nombre": "Diseña Aplicaciones",
+  "maestro": "Miriam A"
+},
+{
+  "_id": {
+    "$oid": "6a0e0517067909968c44a5b3"
+  },
+  "materia_id": 305,
+  "semestre": 6,
+  "nombre": "TS matematicas",
+  "maestro": "Eliseo S"
+},
+{
+  "_id": {
+    "$oid": "6a0e0523067909968c44a5b4"
+  },
+  "materia_id": 306,
+  "semestre": 6,
+  "nombre": "Tutoria",
+  "maestro": "Anayatzin"
+},
+{
+  "_id": {
+    "$oid": "6a0e052e067909968c44a5b5"
+  },
+  "materia_id": 307,
+  "semestre": 6,
+  "nombre": "C.Historica III",
+  "maestro": "Anayatzin"
+},
+{
+  "_id": {
+    "$oid": "6a0e0539067909968c44a5b6"
+  },
+  "materia_id": 308,
+  "semestre": 6,
+  "nombre": "Organis. EyP",
+  "maestro": "Lourdes C"
+},
+{
+  "_id": {
+    "$oid": "6a0f4196c60d62ca367c295a"
+  },
+  "materia_id": 208,
+  "semestre": 4,
+  "nombre": "Reacciones Quimicas",
+  "maestro": "Jessica Jazmin"
+},
+{
+  "_id": {
+    "$oid": "6a0f4369c60d62ca367c2965"
+  },
+  "materia_id": 101,
+  "semestre": 2,
+  "nombre": "Problemas Matematicos II",
+  "maestro": "Diego F"
+},
+{
+  "_id": {
+    "$oid": "6a0f4392c60d62ca367c2966"
+  },
+  "materia_id": 102,
+  "semestre": 2,
+  "nombre": "Ciencias Naturales",
+  "maestro": "Angel Puerta"
+},
+{
+  "_id": {
+    "$oid": "6a0f4456c60d62ca367c2967"
+  },
+  "materia_id": 103,
+  "semestre": 2,
+  "nombre": "Semiconducto",
+  "maestro": "Ubeldi B."
+},
+{
+  "_id": {
+    "$oid": "6a0f4495c60d62ca367c2968"
+  },
+  "materia_id": 104,
+  "semestre": 2,
+  "nombre": "Lengua y Comunicacion II",
+  "maestro": "Ricardo B."
+},
+{
+  "_id": {
+    "$oid": "6a0f44dec60d62ca367c2969"
+  },
+  "materia_id": 105,
+  "semestre": 2,
+  "nombre": "RLC",
+  "maestro": "Ubeldi B."
+},
+{
+  "_id": {
+    "$oid": "6a0f44fcc60d62ca367c296a"
+  },
+  "materia_id": 106,
+  "semestre": 2,
+  "nombre": "Ingles II",
+  "maestro": "Viridiana H."
+},
+{
+  "_id": {
+    "$oid": "6a0f451dc60d62ca367c296b"
+  },
+  "materia_id": 107,
+  "semestre": 2,
+  "nombre": "Sociales II",
+  "maestro": "Moisés"
+},
+{
+  "_id": {
+    "$oid": "6a0f4546c60d62ca367c296c"
+  },
+  "materia_id": 108,
+  "semestre": 2,
+  "nombre": "Cultura Digital II",
+  "maestro": "Victor Ocyel"
+},
+{
+  "_id": {
+    "$oid": "6a0f456dc60d62ca367c296d"
+  },
+  "materia_id": 109,
+  "semestre": 2,
+  "nombre": "Tutorias",
+  "maestro": "Ubeldi B."
+}]

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#1B263B"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvMateriaNombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Nombre de la Materia"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etP1"
+            android:layout_width="45dp"
+            android:layout_height="wrap_content"
+            android:hint="P1"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#555555"
+            android:inputType="numberDecimal"
+            android:gravity="center"
+            android:background="#0D1B2A"
+            android:padding="6dp"
+            android:layout_marginEnd="4dp"
+            android:layout_marginRight="4dp"/> <EditText
+        android:id="@+id/etP2"
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:hint="P2"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#555555"
+        android:inputType="numberDecimal"
+        android:gravity="center"
+        android:background="#0D1B2A"
+        android:padding="6dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginRight="4dp"/> <EditText
+        android:id="@+id/etP3"
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:hint="P3"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#555555"
+        android:inputType="numberDecimal"
+        android:gravity="center"
+        android:background="#0D1B2A"
+        android:padding="6dp"/>
+    </LinearLayout>
+
+</LinearLayout>

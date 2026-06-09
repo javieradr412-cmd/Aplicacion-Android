@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#071624"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar Nuevo Alumno"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ID único del Alumno (Número):"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etIdAlumno"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="number"
+            android:hint="Ej. 11"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Número de Control:"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etNumControl"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:hint="Ej. 2431405226018"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contraseña de Acceso:"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="textPassword"
+            android:hint="Ej. 5678"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre(s):"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="textCapWords"
+            android:hint="Ej. Elani Jimena"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apellido Paterno:"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etApellidoP"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="textCapWords"
+            android:hint="Ej. Duran"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apellido Materno:"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etApellidoM"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="textCapWords"
+            android:hint="Ej. Lara"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Semestre Actual (Número):"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etSemestre"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="number"
+            android:hint="Ej. 4"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Especialidad / Carrera:"
+            android:textColor="#00B0FF"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/etEspecialidad"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#12273D"
+            android:textColor="#FFFFFF"
+            android:inputType="textCapWords"
+            android:hint="Ej. Programación"
+            android:textColorHint="#557291"
+            android:paddingLeft="15dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnRegistrarAlumno"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="AGREGAR ALUMNO"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:backgroundTint="#00B0FF"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+</ScrollView>

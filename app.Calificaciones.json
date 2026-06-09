@@ -1,0 +1,2000 @@
+[{
+  "_id": {
+    "$oid": "6a0f30ddc60d62ca367c291f"
+  },
+  "id_alumno": 10,
+  "id_materia": 307,
+  "parcial1": 0,
+  "parcial2": 0,
+  "parcial3": 0
+},
+{
+  "_id": {
+    "$oid": "6a0f30f9c60d62ca367c2920"
+  },
+  "id_alumno": 10,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3116c60d62ca367c2921"
+  },
+  "id_alumno": 10,
+  "id_materia": 303,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0f3132c60d62ca367c2922"
+  },
+  "id_alumno": 10,
+  "id_materia": 308,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3149c60d62ca367c2923"
+  },
+  "id_alumno": 10,
+  "id_materia": 305,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f315dc60d62ca367c2924"
+  },
+  "id_alumno": 10,
+  "id_materia": 304,
+  "parcial1": 0,
+  "parcial2": 0,
+  "parcial3": 0
+},
+{
+  "_id": {
+    "$oid": "6a0f316ec60d62ca367c2925"
+  },
+  "id_alumno": 10,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3360c60d62ca367c2926"
+  },
+  "id_alumno": 13,
+  "id_materia": 307,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f337fc60d62ca367c2927"
+  },
+  "id_alumno": 13,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3398c60d62ca367c2928"
+  },
+  "id_alumno": 13,
+  "id_materia": 303,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0f33aec60d62ca367c2929"
+  },
+  "id_alumno": 13,
+  "id_materia": 308,
+  "parcial1": 70,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f33c6c60d62ca367c292a"
+  },
+  "id_alumno": 13,
+  "id_materia": 305,
+  "parcial1": 100,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f33d8c60d62ca367c292b"
+  },
+  "id_alumno": 13,
+  "id_materia": 304,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f33ecc60d62ca367c292c"
+  },
+  "id_alumno": 13,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f373ec60d62ca367c292d"
+  },
+  "id_alumno": 15,
+  "id_materia": 301,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3751c60d62ca367c292e"
+  },
+  "id_alumno": 15,
+  "id_materia": 307,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3769c60d62ca367c292f"
+  },
+  "id_alumno": 15,
+  "id_materia": 303,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3784c60d62ca367c2930"
+  },
+  "id_alumno": 15,
+  "id_materia": 308,
+  "parcial1": 60,
+  "parcial2": 70,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f379dc60d62ca367c2931"
+  },
+  "id_alumno": 15,
+  "id_materia": 305,
+  "parcial1": 80,
+  "parcial2": 70,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f37b0c60d62ca367c2932"
+  },
+  "id_alumno": 15,
+  "id_materia": 304,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f37c0c60d62ca367c2933"
+  },
+  "id_alumno": 15,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f382fc60d62ca367c2934"
+  },
+  "id_alumno": 12,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f388ac60d62ca367c2937"
+  },
+  "id_alumno": 12,
+  "id_materia": 307,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3899c60d62ca367c2938"
+  },
+  "id_alumno": 12,
+  "id_materia": 303,
+  "parcial1": 80,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f38a9c60d62ca367c2939"
+  },
+  "id_alumno": 12,
+  "id_materia": 308,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f38b7c60d62ca367c293a"
+  },
+  "id_alumno": 12,
+  "id_materia": 305,
+  "parcial1": 80,
+  "parcial2": 70,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f38c2c60d62ca367c293b"
+  },
+  "id_alumno": 12,
+  "id_materia": 304,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f38cdc60d62ca367c293c"
+  },
+  "id_alumno": 12,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f38ecc60d62ca367c293d"
+  },
+  "id_alumno": 14,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f38f6c60d62ca367c293e"
+  },
+  "id_alumno": 14,
+  "id_materia": 307,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3904c60d62ca367c293f"
+  },
+  "id_alumno": 14,
+  "id_materia": 303,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3913c60d62ca367c2940"
+  },
+  "id_alumno": 14,
+  "id_materia": 308,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3924c60d62ca367c2941"
+  },
+  "id_alumno": 14,
+  "id_materia": 305,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f392dc60d62ca367c2942"
+  },
+  "id_alumno": 14,
+  "id_materia": 304,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3936c60d62ca367c2943"
+  },
+  "id_alumno": 14,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3955c60d62ca367c2944"
+  },
+  "id_alumno": 9,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f395dc60d62ca367c2945"
+  },
+  "id_alumno": 9,
+  "id_materia": 307,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f396cc60d62ca367c2946"
+  },
+  "id_alumno": 9,
+  "id_materia": 303,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3978c60d62ca367c2947"
+  },
+  "id_alumno": 9,
+  "id_materia": 308,
+  "parcial1": 70,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3984c60d62ca367c2948"
+  },
+  "id_alumno": 9,
+  "id_materia": 305,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f398bc60d62ca367c2949"
+  },
+  "id_alumno": 9,
+  "id_materia": 304,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f3993c60d62ca367c294a"
+  },
+  "id_alumno": 9,
+  "id_materia": 302,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f39aac60d62ca367c294b"
+  },
+  "id_alumno": 11,
+  "id_materia": 301,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f39b5c60d62ca367c294c"
+  },
+  "id_alumno": 11,
+  "id_materia": 307,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f39c6c60d62ca367c294d"
+  },
+  "id_alumno": 11,
+  "id_materia": 303,
+  "parcial1": 70,
+  "parcial2": 60,
+  "parcial3": 60
+},
+{
+  "_id": {
+    "$oid": "6a0f3ae5c60d62ca367c2950"
+  },
+  "id_alumno": 11,
+  "id_materia": 305,
+  "parcial1": 70,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f3af5c60d62ca367c2951"
+  },
+  "id_alumno": 11,
+  "id_materia": 304,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0f3b07c60d62ca367c2952"
+  },
+  "id_alumno": 11,
+  "id_materia": 302,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0f401bc60d62ca367c2953"
+  },
+  "id_alumno": 11,
+  "id_materia": 308,
+  "parcial1": 60,
+  "parcial2": 60,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4062c60d62ca367c2954"
+  },
+  "id_alumno": 5,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4073c60d62ca367c2955"
+  },
+  "id_alumno": 5,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f407fc60d62ca367c2956"
+  },
+  "id_alumno": 5,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f408cc60d62ca367c2957"
+  },
+  "id_alumno": 5,
+  "id_materia": 204,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f40a0c60d62ca367c2958"
+  },
+  "id_alumno": 5,
+  "id_materia": 205,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f40aec60d62ca367c2959"
+  },
+  "id_alumno": 5,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f41a1c60d62ca367c295b"
+  },
+  "id_alumno": 5,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f41dbc60d62ca367c295c"
+  },
+  "id_alumno": 5,
+  "id_materia": 208,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f41f9c60d62ca367c295d"
+  },
+  "id_alumno": 6,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4209c60d62ca367c295e"
+  },
+  "id_alumno": 6,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4213c60d62ca367c295f"
+  },
+  "id_alumno": 6,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f421cc60d62ca367c2960"
+  },
+  "id_alumno": 6,
+  "id_materia": 204,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f422fc60d62ca367c2961"
+  },
+  "id_alumno": 6,
+  "id_materia": 205,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f4237c60d62ca367c2962"
+  },
+  "id_alumno": 6,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4241c60d62ca367c2963"
+  },
+  "id_alumno": 6,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f424ac60d62ca367c2964"
+  },
+  "id_alumno": 6,
+  "id_materia": 208,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f45e4c60d62ca367c296e"
+  },
+  "id_alumno": 3,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f45fcc60d62ca367c296f"
+  },
+  "id_alumno": 3,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4608c60d62ca367c2970"
+  },
+  "id_alumno": 3,
+  "id_materia": 205,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0f4616c60d62ca367c2971"
+  },
+  "id_alumno": 3,
+  "id_materia": 203,
+  "parcial1": 70,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4624c60d62ca367c2972"
+  },
+  "id_alumno": 3,
+  "id_materia": 204,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f462cc60d62ca367c2973"
+  },
+  "id_alumno": 3,
+  "id_materia": 208,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4634c60d62ca367c2974"
+  },
+  "id_alumno": 3,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0f4640c60d62ca367c2975"
+  },
+  "id_alumno": 3,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c2976"
+  },
+  "id_alumno": 2,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c2977"
+  },
+  "id_alumno": 2,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c2978"
+  },
+  "id_alumno": 2,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c2979"
+  },
+  "id_alumno": 2,
+  "id_materia": 204,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c297a"
+  },
+  "id_alumno": 2,
+  "id_materia": 205,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c297b"
+  },
+  "id_alumno": 2,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c297c"
+  },
+  "id_alumno": 2,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fa72ec60d62ca367c297d"
+  },
+  "id_alumno": 2,
+  "id_materia": 208,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c297e"
+  },
+  "id_alumno": 9,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c297f"
+  },
+  "id_alumno": 10,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c2980"
+  },
+  "id_alumno": 11,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c2981"
+  },
+  "id_alumno": 12,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c2982"
+  },
+  "id_alumno": 13,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c2983"
+  },
+  "id_alumno": 14,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fac11c60d62ca367c2984"
+  },
+  "id_alumno": 15,
+  "id_materia": 206,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c2985"
+  },
+  "id_alumno": 1,
+  "id_materia": 201,
+  "parcial1": 50,
+  "parcial2": 50,
+  "parcial3": 50
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c2986"
+  },
+  "id_alumno": 1,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c2987"
+  },
+  "id_alumno": 1,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c2988"
+  },
+  "id_alumno": 1,
+  "id_materia": 204,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c2989"
+  },
+  "id_alumno": 1,
+  "id_materia": 205,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c298a"
+  },
+  "id_alumno": 1,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c298b"
+  },
+  "id_alumno": 1,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fbfa1c60d62ca367c298c"
+  },
+  "id_alumno": 1,
+  "id_materia": 208,
+  "parcial1": 80,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c298d"
+  },
+  "id_alumno": 4,
+  "id_materia": 201,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c298e"
+  },
+  "id_alumno": 4,
+  "id_materia": 202,
+  "parcial1": 60,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c298f"
+  },
+  "id_alumno": 4,
+  "id_materia": 203,
+  "parcial1": 70,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c2990"
+  },
+  "id_alumno": 4,
+  "id_materia": 204,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c2991"
+  },
+  "id_alumno": 4,
+  "id_materia": 205,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c2992"
+  },
+  "id_alumno": 4,
+  "id_materia": 206,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c2993"
+  },
+  "id_alumno": 4,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fc5dec60d62ca367c2994"
+  },
+  "id_alumno": 4,
+  "id_materia": 208,
+  "parcial1": 70,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c2995"
+  },
+  "id_alumno": 16,
+  "id_materia": 101,
+  "parcial1": 70,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c2996"
+  },
+  "id_alumno": 16,
+  "id_materia": 102,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c2997"
+  },
+  "id_alumno": 16,
+  "id_materia": 103,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c2998"
+  },
+  "id_alumno": 16,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c2999"
+  },
+  "id_alumno": 16,
+  "id_materia": 105,
+  "parcial1": 80,
+  "parcial2": 60,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c299a"
+  },
+  "id_alumno": 16,
+  "id_materia": 106,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c299b"
+  },
+  "id_alumno": 16,
+  "id_materia": 107,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c299c"
+  },
+  "id_alumno": 16,
+  "id_materia": 108,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf49c60d62ca367c299d"
+  },
+  "id_alumno": 16,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c299e"
+  },
+  "id_alumno": 17,
+  "id_materia": 101,
+  "parcial1": 50,
+  "parcial2": 100,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c299f"
+  },
+  "id_alumno": 17,
+  "id_materia": 102,
+  "parcial1": 60,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a0"
+  },
+  "id_alumno": 17,
+  "id_materia": 103,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a1"
+  },
+  "id_alumno": 17,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a2"
+  },
+  "id_alumno": 17,
+  "id_materia": 105,
+  "parcial1": 90,
+  "parcial2": 70,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a3"
+  },
+  "id_alumno": 17,
+  "id_materia": 106,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a4"
+  },
+  "id_alumno": 17,
+  "id_materia": 107,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a5"
+  },
+  "id_alumno": 17,
+  "id_materia": 108,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf51c60d62ca367c29a6"
+  },
+  "id_alumno": 17,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29a7"
+  },
+  "id_alumno": 18,
+  "id_materia": 101,
+  "parcial1": 50,
+  "parcial2": 50,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29a8"
+  },
+  "id_alumno": 18,
+  "id_materia": 102,
+  "parcial1": 60,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29a9"
+  },
+  "id_alumno": 18,
+  "id_materia": 103,
+  "parcial1": 80,
+  "parcial2": 60,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29aa"
+  },
+  "id_alumno": 18,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29ab"
+  },
+  "id_alumno": 18,
+  "id_materia": 105,
+  "parcial1": 60,
+  "parcial2": 90,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29ac"
+  },
+  "id_alumno": 18,
+  "id_materia": 106,
+  "parcial1": 50,
+  "parcial2": 70,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29ad"
+  },
+  "id_alumno": 18,
+  "id_materia": 107,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29ae"
+  },
+  "id_alumno": 18,
+  "id_materia": 108,
+  "parcial1": 60,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a0fcf59c60d62ca367c29af"
+  },
+  "id_alumno": 18,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b0"
+  },
+  "id_alumno": 19,
+  "id_materia": 101,
+  "parcial1": 50,
+  "parcial2": 70,
+  "parcial3": 60
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b1"
+  },
+  "id_alumno": 19,
+  "id_materia": 102,
+  "parcial1": 50,
+  "parcial2": 70,
+  "parcial3": 60
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b2"
+  },
+  "id_alumno": 19,
+  "id_materia": 103,
+  "parcial1": 90,
+  "parcial2": 60,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b3"
+  },
+  "id_alumno": 19,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b4"
+  },
+  "id_alumno": 19,
+  "id_materia": 105,
+  "parcial1": 90,
+  "parcial2": 60,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b5"
+  },
+  "id_alumno": 19,
+  "id_materia": 106,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b6"
+  },
+  "id_alumno": 19,
+  "id_materia": 107,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b7"
+  },
+  "id_alumno": 19,
+  "id_materia": 108,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a137f1ec60d62ca367c29b8"
+  },
+  "id_alumno": 19,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29b9"
+  },
+  "id_alumno": 20,
+  "id_materia": 101,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29ba"
+  },
+  "id_alumno": 20,
+  "id_materia": 102,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29bb"
+  },
+  "id_alumno": 20,
+  "id_materia": 103,
+  "parcial1": 70,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29bc"
+  },
+  "id_alumno": 20,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29bd"
+  },
+  "id_alumno": 20,
+  "id_materia": 105,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29be"
+  },
+  "id_alumno": 20,
+  "id_materia": 106,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29bf"
+  },
+  "id_alumno": 20,
+  "id_materia": 107,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29c0"
+  },
+  "id_alumno": 20,
+  "id_materia": 108,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a13800cc60d62ca367c29c1"
+  },
+  "id_alumno": 20,
+  "id_materia": 109,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c2907"
+  },
+  "id_alumno": 21,
+  "id_materia": 101,
+  "parcial1": 100,
+  "parcial2": 1000,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c2908"
+  },
+  "id_alumno": 21,
+  "id_materia": 104,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c2909"
+  },
+  "id_alumno": 21,
+  "id_materia": 102,
+  "parcial1": 20,
+  "parcial2": 40,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290a"
+  },
+  "id_alumno": 21,
+  "id_materia": 108,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290b"
+  },
+  "id_alumno": 21,
+  "id_materia": 105,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290c"
+  },
+  "id_alumno": 21,
+  "id_materia": 103,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290d"
+  },
+  "id_alumno": 21,
+  "id_materia": 107,
+  "parcial1": 100,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290e"
+  },
+  "id_alumno": 21,
+  "id_materia": 106,
+  "parcial1": 70,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148b983180299f707c290f"
+  },
+  "id_alumno": 21,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2910"
+  },
+  "id_alumno": 22,
+  "id_materia": 101,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2911"
+  },
+  "id_alumno": 22,
+  "id_materia": 104,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2912"
+  },
+  "id_alumno": 22,
+  "id_materia": 102,
+  "parcial1": 90,
+  "parcial2": 90,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2913"
+  },
+  "id_alumno": 22,
+  "id_materia": 108,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2914"
+  },
+  "id_alumno": 22,
+  "id_materia": 105,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2915"
+  },
+  "id_alumno": 22,
+  "id_materia": 103,
+  "parcial1": 90,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2916"
+  },
+  "id_alumno": 22,
+  "id_materia": 107,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2917"
+  },
+  "id_alumno": 22,
+  "id_materia": 106,
+  "parcial1": 50,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a148c643180299f707c2918"
+  },
+  "id_alumno": 22,
+  "id_materia": 109,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c2919"
+  },
+  "id_alumno": 7,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291a"
+  },
+  "id_alumno": 7,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291b"
+  },
+  "id_alumno": 7,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291c"
+  },
+  "id_alumno": 7,
+  "id_materia": 204,
+  "parcial1": 80,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291d"
+  },
+  "id_alumno": 7,
+  "id_materia": 205,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291e"
+  },
+  "id_alumno": 7,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 70,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c291f"
+  },
+  "id_alumno": 7,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db3b3180299f707c2920"
+  },
+  "id_alumno": 7,
+  "id_materia": 208,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 90
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2921"
+  },
+  "id_alumno": 8,
+  "id_materia": 201,
+  "parcial1": 100,
+  "parcial2": 90,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2922"
+  },
+  "id_alumno": 8,
+  "id_materia": 202,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2923"
+  },
+  "id_alumno": 8,
+  "id_materia": 203,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2924"
+  },
+  "id_alumno": 8,
+  "id_materia": 204,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2925"
+  },
+  "id_alumno": 8,
+  "id_materia": 205,
+  "parcial1": 90,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2926"
+  },
+  "id_alumno": 8,
+  "id_materia": 206,
+  "parcial1": 100,
+  "parcial2": 80,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2927"
+  },
+  "id_alumno": 8,
+  "id_materia": 207,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a14db643180299f707c2928"
+  },
+  "id_alumno": 8,
+  "id_materia": 208,
+  "parcial1": 80,
+  "parcial2": 90,
+  "parcial3": 100
+},
+{
+  "_id": {
+    "$oid": "6a218ce2b795b5a4967aa075"
+  },
+  "id_materia": 306,
+  "id_alumno": 10,
+  "parcial1": 100,
+  "parcial2": 100,
+  "parcial3": 80
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa077"
+  },
+  "id_alumno": 22,
+  "id_materia": 302,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa076"
+  },
+  "id_materia": 301,
+  "id_alumno": 22,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa078"
+  },
+  "id_alumno": 22,
+  "id_materia": 304,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa079"
+  },
+  "id_alumno": 22,
+  "id_materia": 303,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa07a"
+  },
+  "id_alumno": 22,
+  "id_materia": 307,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa07b"
+  },
+  "id_alumno": 22,
+  "id_materia": 305,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa07c"
+  },
+  "id_materia": 308,
+  "id_alumno": 22,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a259fccb795b5a4967aa07d"
+  },
+  "id_alumno": 22,
+  "id_materia": 306,
+  "parcial1": 70,
+  "parcial2": 70,
+  "parcial3": 70
+},
+{
+  "_id": {
+    "$oid": "6a26d8beb795b5a4967aa07e"
+  },
+  "id_materia": 301,
+  "id_alumno": 23,
+  "parcial1": 0,
+  "parcial2": 0,
+  "parcial3": 0
+},
+{
+  "_id": {
+    "$oid": "6a26d8beb795b5a4967aa07f"
+  },
+  "id_alumno": 23,
+  "id_materia": 302,
+  "parcial1": 9,
+  "parcial2": 10,
+  "parcial3": 8
+},
+{
+  "_id": {
+    "$oid": "6a26d8beb795b5a4967aa080"
+  },
+  "id_alumno": 23,
+  "id_materia": 304,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a26d8bfb795b5a4967aa081"
+  },
+  "id_alumno": 23,
+  "id_materia": 303,
+  "parcial1": 6,
+  "parcial2": 6,
+  "parcial3": 6
+},
+{
+  "_id": {
+    "$oid": "6a26d8bfb795b5a4967aa082"
+  },
+  "id_alumno": 23,
+  "id_materia": 307,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a26d8bfb795b5a4967aa083"
+  },
+  "id_alumno": 23,
+  "id_materia": 306,
+  "parcial1": 10,
+  "parcial2": 10,
+  "parcial3": 10
+},
+{
+  "_id": {
+    "$oid": "6a26d8bfb795b5a4967aa084"
+  },
+  "id_alumno": 23,
+  "id_materia": 308,
+  "parcial1": 6,
+  "parcial2": 6,
+  "parcial3": 6
+},
+{
+  "_id": {
+    "$oid": "6a26d8bfb795b5a4967aa085"
+  },
+  "id_materia": 305,
+  "id_alumno": 23,
+  "parcial1": 10,
+  "parcial2": 9,
+  "parcial3": 10
+}]
